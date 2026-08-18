@@ -33,7 +33,7 @@ communication and human motion detection simultaneously within a shared waveform
 
 
 <p align="center">
-  <img src="results/Picture1.png" width="760">
+  <img src="results/Picture1.png" width="300">
 </p>
 
 <p align="center">
