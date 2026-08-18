@@ -4,14 +4,17 @@ Elderly individuals living alone are at significant risk of injury from falls du
 and delayed detection of such events can lead to serious health consequences. Existing monitoring 
 approaches, including marker-based systems and indoor cameras, raise considerable privacy 
 concerns among the people they are intended to help, which has limited their practical adoption in 
-home environments. 
+home environments. \
+
+
 This report presents the design and simulation of an Integrated Sensing and Communication 
 (ISAC) system that addresses this problem using radar waveforms to detect and monitor human 
 motion indoors, with no cameras or physical markers required. The system uses a joint radar
 communication design based on OFDM waveforms with QPSK modulation, so that target 
 detection and data communication for indoor devices are handled simultaneously from the same 
 transmitted signal, improving spectral efficiency and removing the need for separate hardware for 
-each function. 
+each function. \
+
 The joint system is evaluated through simulation. Multi-user communication is supported through 
 code-division techniques that allow several users to share the same bandwidth, while the radar 
 processing chain uses detection and Doppler-processing methods for tracking human motion. The 
