@@ -33,19 +33,19 @@ communication and human motion detection simultaneously within a shared waveform
 
 
 <p align="center">
-  <img src="results/Picture1.png" width="300">
+  <img src="results/Picture1.png" width="500">
 </p>
 
 <p align="center">
-  <img src="results/Picture2.png" width="760">
+  <img src="results/Picture2.png" width="500">
 </p>
 
 <p align="center">
-  <img src="results/Picture3.png" width="760">
+  <img src="results/Picture3.png" width="500">
 </p>
 
 <p align="center">
-  <img src="results/Picture4.png" width="760">
+  <img src="results/Picture4.png" width="500">
 </p>
 
 ## Run
